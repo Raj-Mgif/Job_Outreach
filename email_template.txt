@@ -1,0 +1,30 @@
+Hi {name},
+
+I hope you're doing well.
+
+My name is Raj Kumar Mishra, and I am a final-year B.Tech CSE (AI/ML) student graduating in 2026.
+
+I am interested in internship or entry-level opportunities at {company}.
+
+My skills include:
+• React.js
+• Next.js
+• Node.js
+• FastAPI
+• MongoDB
+• PostgreSQL
+• Python
+• AI/ML
+
+Portfolio:
+https://porfolio-raj.vercel.app/
+
+GitHub:
+https://github.com/Raj-Mgif
+
+I have attached my resume for consideration.
+
+Thank you for your time.
+
+Best Regards,
+Raj Kumar Mishra
